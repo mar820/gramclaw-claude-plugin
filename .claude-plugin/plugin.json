@@ -21,11 +21,6 @@
   "documentationUrl": "https://gramclaw.com/en/docs/api",
   "privacyPolicyUrl": "https://gramclaw.com/en/privacy",
   "termsOfServiceUrl": "https://gramclaw.com/en/terms",
-  "network": {
-    "hosts": [
-      "gramclaw.com"
-    ]
-  },
   "userConfig": {
     "api_key": {
       "type": "string",
