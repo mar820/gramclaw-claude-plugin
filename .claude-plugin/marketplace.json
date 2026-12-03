@@ -1,0 +1,14 @@
+{
+  "name": "gramclaw",
+  "description": "Official GramClaw plugin for Claude Code: Telegram outreach CRM over MCP.",
+  "owner": {
+    "name": "GramClaw"
+  },
+  "plugins": [
+    {
+      "name": "gramclaw",
+      "source": "./",
+      "description": "Telegram outreach CRM for Claude: chats, message search and pipeline via GramClaw's remote MCP server."
+    }
+  ]
+}

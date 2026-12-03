@@ -1,0 +1,47 @@
+{
+  "name": "gramclaw",
+  "displayName": "GramClaw",
+  "version": "0.1.0",
+  "description": "Telegram outreach CRM for Claude: read chats, search message history and manage your sales pipeline through GramClaw's remote MCP server.",
+  "author": {
+    "name": "GramClaw",
+    "url": "https://gramclaw.com"
+  },
+  "homepage": "https://gramclaw.com/en/telegram-mcp",
+  "repository": "https://github.com/mar820/gramclaw-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "crm",
+    "outreach",
+    "sales",
+    "pipeline",
+    "mcp"
+  ],
+  "documentationUrl": "https://gramclaw.com/en/docs/api",
+  "privacyPolicyUrl": "https://gramclaw.com/en/privacy",
+  "termsOfServiceUrl": "https://gramclaw.com/en/terms",
+  "network": {
+    "hosts": [
+      "gramclaw.com"
+    ]
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "GramClaw API key",
+      "description": "Create one in GramClaw: Settings > API / MCP. Pick only the scopes you need.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "gramclaw": {
+      "type": "http",
+      "url": "https://gramclaw.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}
